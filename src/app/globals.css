@@ -1,26 +1,47 @@
 @import "tailwindcss";
 
+@theme {
+  --font-serif: var(--font-playfair), serif;
+  --font-sans: var(--font-outfit), sans-serif;
+  --color-warm-stone: #fafaf9;
+  --color-deep-stone: #1c1917;
+  --color-accent-gold: #b4916a;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --background: #fafaf9;
+  /* Warm Stone */
+  --foreground: #1c1917;
+  /* Deep Stone */
+  --accent: #b4916a;
+  /* Soft Bronze/Gold */
+  --border: #e7e5e4;
 }
 
 body {
-  background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--background);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@layer utilities {
+  .text-luxury {
+    letter-spacing: -0.01em;
+  }
+}
+
+/* Smooth scrolling for category nav */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Clean UI defaults */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Luxury card shadow */
+.luxury-shadow {
+  box-shadow: 0 4px 20px -2px rgba(28, 25, 23, 0.05);
 }

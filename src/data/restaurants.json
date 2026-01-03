@@ -1,0 +1,108 @@
+[
+  {
+    "slug": "ozurgeti-cafe",
+    "name": "Ozurgeti Cafe",
+    "logo": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=200&h=200&auto=format&fit=crop",
+    "currency": "₾",
+    "categories": [
+      {
+        "id": "c1",
+        "name": "Popular",
+        "items": [
+          {
+            "id": "i1",
+            "name": "Khachapuri Adjaruli",
+            "description": "Traditional boat-shaped cheese bread with egg and butter.",
+            "price": 12.50,
+            "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?q=80&w=400&h=300&auto=format&fit=crop",
+            "available": true
+          },
+          {
+            "id": "i2",
+            "name": "Khinkali (5 pcs)",
+            "description": "Juicy dumplings filled with spiced meat and herbs.",
+            "price": 9.00,
+            "image": "https://images.unsplash.com/photo-1601050633729-19369ad87973?q=80&w=400&h=300&auto=format&fit=crop",
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "c2",
+        "name": "Mains",
+        "items": [
+          {
+            "id": "i3",
+            "name": "Shkmeruli",
+            "description": "Chicken in creamy garlic sauce.",
+            "price": 18.00,
+            "image": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?q=80&w=400&h=300&auto=format&fit=crop",
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "c3",
+        "name": "Drinks",
+        "items": [
+          {
+            "id": "i4",
+            "name": "Lagidze Water",
+            "description": "Famous Georgian soda with various flavors.",
+            "price": 3.50,
+            "available": true
+          },
+          {
+            "id": "i5",
+            "name": "Borjomi",
+            "description": "Natural sparkling mineral water.",
+            "price": 2.50,
+            "available": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "tea-house",
+    "name": "Golden Leaf Tea House",
+    "logo": "https://images.unsplash.com/photo-1544787210-2211d2473d77?q=80&w=200&h=200&auto=format&fit=crop",
+    "currency": "$",
+    "categories": [
+      {
+        "id": "t1",
+        "name": "Hot Teas",
+        "items": [
+          {
+            "id": "ti1",
+            "name": "Oolong Tea",
+            "description": "Traditional semi-oxidized Chinese tea.",
+            "price": 5.50,
+            "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?q=80&w=400&h=300&auto=format&fit=crop",
+            "available": true
+          },
+          {
+            "id": "ti2",
+            "name": "Jasmine Green Tea",
+            "description": "Fragrant green tea scented with jasmine blossoms.",
+            "price": 4.50,
+            "available": true
+          }
+        ]
+      },
+      {
+        "id": "t2",
+        "name": "Pastries",
+        "items": [
+          {
+            "id": "ti3",
+            "name": "Matcha Cheesecake",
+            "description": "Creamy cheesecake infused with premium matcha green tea.",
+            "price": 7.00,
+            "available": true
+          }
+        ]
+      }
+    ]
+  }
+]
